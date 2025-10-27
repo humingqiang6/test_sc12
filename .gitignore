@@ -1,19 +1,4 @@
 ```
-# Environment
-.env
-.env.local
-*.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Docker-related (if Dockerfile exists)
-.dockerenv
-Dockerfile_flask_app.*
+# Compiled and build artifacts
+*.js
 ```
