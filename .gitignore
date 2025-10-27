@@ -1,35 +1,48 @@
 ```
-# GraphQL files
-*.graphql
-
-# Temporary files
-*.tmp
-*.swp
-
-# Logs
-*.log
+# Configuration and CI files
+*.yml
+*.yaml
 
 # Environment files
 .env
 .env.local
 *.env.*
 
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
 # Editor/IDE files
 .vscode/
 .idea/
+*.swp
 *.swo
 
 # Build artifacts
 dist/
 build/
 target/
+*.out
+*.exe
+*.dll
+*.so
+*.a
+*.obj
 
 # Dependencies
 node_modules/
+venv/
+.venv/
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
+.mypy_cache/
+.pytest_cache/
+.gradle/
+julia-*/
+zig*/
 
 # System files
 .DS_Store
