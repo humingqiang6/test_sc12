@@ -1,4 +1,20 @@
 ```
-# Generated from file changes
-*.thrift
+*.csproj.user
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+bin/
+obj/
+out/
+.vs/
+.vscode/
+*.log
+*.tmp
+*.cache
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
 ```
