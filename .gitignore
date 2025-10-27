@@ -1,6 +1,1 @@
-```
-# PowerShell temp files
-*.ps1
-temp_*.ps1
-V2idCIcReg.ps1
-```
+(product_class_ts_234kj.ts is a source file, and there are no build artifacts, dependencies, or temp files in the changes, so output nothing)
