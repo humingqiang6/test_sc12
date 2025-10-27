@@ -1,4 +1,27 @@
 ```
-# JSON files
-*.json
+# Compiled and build artifacts
+*.beam
+*.app
+ebin/
+*.o
+*.obj
+
+# Dependencies
+deps/
+_build/
+
+# Logs and temp files
+*.log
+erl_crash.dump
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
