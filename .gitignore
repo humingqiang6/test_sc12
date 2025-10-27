@@ -1,12 +1,3 @@
 ```
-# Temporary files
-*.tmp
-tmp.*
-
-# Shell script temporary files
-*.sh~
-
-# System files
-.DS_Store
-Thumbs.db
+*.log
 ```
