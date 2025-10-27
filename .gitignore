@@ -1,3 +1,15 @@
-(view_8p78nxlg.py is a Python source file, which should not be ignored according to the rules)
-
-(empty — output nothing)
+```
+# LaTeX build artifacts
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
+```
