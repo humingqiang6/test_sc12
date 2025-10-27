@@ -1,14 +1,17 @@
 ```
 # Compiled and build artifacts
-*.class
+*.mex*
 *.o
 *.obj
+*.a
+*.so
+*.dll
+*.exe
 *.out
 
 # Dependencies
-__pycache__/
-*.pyc
-*.pyo
+.meteor/
+octave-workspace/
 
 # Logs and temp files
 *.log
@@ -24,7 +27,7 @@ __pycache__/
 .env.local
 *.env.*
 
-# Coverage
+# Coverage reports
 coverage/
 htmlcov/
 .coverage
@@ -33,14 +36,9 @@ htmlcov/
 dist/
 build/
 *.tar.gz
-*.whl
-*.egg
-*.egg-info/
+*.zip
 
-# IDE specific
-*.swp
-*.swo
-*~
+# OS generated files
 .DS_Store
 Thumbs.db
 ```
