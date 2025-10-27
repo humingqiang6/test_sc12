@@ -1,62 +1,18 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.rds
+*.RData
 *.o
-*.obj
-*.class
-*.exe
-*.dll
 *.so
+*.dll
 *.a
-*.out
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-.env.*
-
-# Build directories
-dist/
-build/
-target/
-.gradle/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python specific
-.mypy_cache/
-.pytest_cache/
-
-# Compressed files
+*.dylib
+*.tar.gz
 *.zip
-*.gz
 *.tar
-*.tgz
+*.gz
 *.bz2
 *.xz
-*.7z
-*.rar
 *.zst
 *.lz4
 *.lzh
@@ -67,8 +23,34 @@ htmlcov/
 *.Z
 *.lz
 *.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+
+# Dependencies
+.Rprofile
+.Rproj.user/
+.Rhistory
+.RData
+.Rbuildignore
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# R specific
+.Rproj.user/
+.Rhistory
+.RData
+.Rbuildignore
 ```
