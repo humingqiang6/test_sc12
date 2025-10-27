@@ -1,4 +1,4 @@
 ```
-# JSON files
-*.json
+# Generated from file changes
+*.thrift
 ```
