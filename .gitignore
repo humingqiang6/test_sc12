@@ -1,3 +1,92 @@
-(scrape_titles_3k8x9m2n.py and scraped_titles_sgapoam7.txt are source/config files, no build artifacts, dependencies, or temp files in the changes)
+```
+# Compiled files
+*.csproj.user
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+*.pidb
+*.metadata
+*.builds
+*.log
+*.csproj.CoreCompileInputs.cache
+*.csproj.AssemblyReference.cache
 
-(empty - output nothing)
+# Dependencies
+packages/
+bin/
+obj/
+out/
+.vs/
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+.env.*
+!.env.example
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Testing
+coverage/
+htmlcov/
+.coverage
+*.coverage
+.nyc_output/
+
+# Logs
+*.log
+!CHANGELOG.md
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+
+# Build outputs
+dist/
+build/
+target/
+release/
+debug/
+*.dll
+*.exe
+*.so
+*.dylib
+*.jar
+*.war
+*.ear
+*.aar
+*.zip
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.7z
+*.rar
+*.gz
+*.bz2
+*.xz
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+```
