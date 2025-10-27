@@ -1,19 +1,28 @@
 ```
-# Environment
-.env
-.env.local
-*.env.*
+# VBA/Excel related files
+*.bas
+*.vba
+macro_*.vba
+
+# Python compiled files
+*.pyc
+__pycache__/
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
+
+# Environment files
+.env
+.env.local
+*.env.*
 
 # Editors
 .vscode/
 .idea/
 
-# Docker-related (if Dockerfile exists)
-.dockerenv
-Dockerfile_flask_app.*
+# Backup and swap files
+*.bak
+*.swp
+*~
 ```
