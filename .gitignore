@@ -1,7 +1,25 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-sort_array
+# Generated/compiled files
+*.js.map
+*.min.js
+dist/
+build/
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Dependencies
+node_modules/
 ```
