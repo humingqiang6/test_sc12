@@ -1,2 +1,1 @@
-(filter_closure.groovy
-(hObvQaCpwj.groovy
+Nothing should be ignored since the added files are Ruby source code files (.rb) which are source files and not build artifacts, dependencies, or temporary files.
