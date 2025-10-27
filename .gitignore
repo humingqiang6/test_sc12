@@ -1,25 +1,27 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.swiftmodule
+*.swiftdoc
+*.sib
+*.sib~
+*.d
 *.o
-*.obj
-dist/
-build/
 *.out
 
 # Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-*.env.*
+Packages/
+.build/
+.swift-version
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+
+# Environment
+.env
+.env.local
+.env.*
 
 # Editors
 .vscode/
@@ -28,35 +30,14 @@ venv/
 *.swo
 
 # Coverage
+.coverage
 coverage/
 htmlcov/
-.coverage
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+# Xcode (if applicable)
+*.xcodeproj/
+*.xcworkspace/
+*.app
+*.ipa
+*.dSYM/
 ```
