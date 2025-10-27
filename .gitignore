@@ -1,1 +1,12 @@
-Nothing should be ignored based on the provided file changes. The only added file is `circle_area.f90`, which is a source code file and should not be ignored.
+```
+# Temporary files
+*.tmp
+tmp.*
+
+# Shell script temporary files
+*.sh~
+
+# System files
+.DS_Store
+Thumbs.db
+```
