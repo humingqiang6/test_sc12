@@ -1,46 +1,8 @@
 ```
-# Compiled and build artifacts
-*.class
-*.o
-*.obj
-*.out
+# SQL query files (if they are auto-generated)
+*.sql
 
-# Dependencies
-__pycache__/
-*.pyc
-*.pyo
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Distribution / packaging
-dist/
-build/
-*.tar.gz
-*.whl
-*.egg
-*.egg-info/
-
-# IDE specific
-*.swp
-*.swo
-*~
-.DS_Store
-Thumbs.db
+# If this SQL file is auto-generated, you might want to ignore it
+# Otherwise, remove this line if it's a source file
+insert_users_query_*.sql
 ```
