@@ -1,18 +1,19 @@
-# Build and Release Folders
-bin-debug/
-bin-release/
-[Oo]bj/
-[Bb]in/
+```
+# Environment
+.env
+.env.local
+*.env.*
 
-# Other files and folders
-.settings/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
-# Executables
-*.swf
-*.air
-*.ipa
-*.apk
+# Editors
+.vscode/
+.idea/
 
-# Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
-# should NOT be excluded as they contain compiler settings and other important
-# information for Eclipse / Flash Builder.
+# Docker-related (if Dockerfile exists)
+.dockerenv
+Dockerfile_flask_app.*
+```
