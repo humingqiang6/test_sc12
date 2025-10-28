@@ -1,4 +1,22 @@
-```
+```dart
 # Compiled files
-*.cr
+*.dart.js
+*.js
+*.map
+
+# Build outputs
+build/
+dist/
+out/
+
+# Dependencies
+pubspec.lock
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.*
 ```
