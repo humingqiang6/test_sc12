@@ -1,7 +1,9 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-sort_array
+# Configuration files
+*.yml
+*.yaml
+
+# Workflow files
+test-workflow.yml
+edcf205a60856510.yml
 ```
