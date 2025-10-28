@@ -1,2 +1,28 @@
-(filter_closure.groovy
-(hObvQaCpwj.groovy
+```
+# Database files
+*.db
+
+# Python
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+```
