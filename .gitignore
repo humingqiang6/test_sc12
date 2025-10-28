@@ -1,1 +1,27 @@
-Nothing to output - the added files (opencv_script.py, t91ngsnjp5.py, test_image.jpg) are source code files and an image file, which should not be ignored according to the rules.
+```
+# Compiled and build artifacts
+*.nimble
+*.nims
+*.so
+*.dll
+*.exe
+*.out
+
+# Dependencies
+.nimble/
+nimcache/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
