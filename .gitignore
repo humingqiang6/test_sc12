@@ -1,29 +1,41 @@
-```
+```rust
 # Compiled and build artifacts
 *.o
 *.obj
+*.exe
+*.dll
+*.so
+*.a
 *.out
+target/
 
 # Dependencies
-__pycache__/
-*.pyc
-*.pyo
+Cargo.lock
+vendor/
+.cargo/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
 # Environment
 .env
 .env.local
 *.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Rust-specific
+**/*.rs.bk
+```
+
+Wait, let me reconsider. The only file added is `ownership_demo.rs`, which is a Rust source file. There are no build artifacts, dependency directories, or temporary files in the changes. According to rule #6, if the change list contains ONLY source files and NO build artifacts, dependencies, or temp files, I should output an empty .gitignore.
+
+```rust
+
 ```
