@@ -1,25 +1,29 @@
 ```
-# Compiled and build artifacts
-*.beam
-*.o
-*.obj
+# Database files
+*.db
 
-# Dependencies
-ebin/
-_deps/
-_build/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
 # Environment
+.venv/
+venv/
+env/
+.ENV
 .env
-.env.local
-*.env.*
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
