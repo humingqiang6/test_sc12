@@ -1,0 +1,50 @@
+/* CSS animation for rotation */
+
+.rotate-element {
+  width: 100px;
+  height: 100px;
+  background-color: #3498db;
+  margin: 50px auto;
+  animation: rotate 2s linear infinite;
+}
+
+.rotate-element:hover {
+  animation-duration: 0.5s; /* Speed up on hover */
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Alternative rotating elements with different styles */
+.rotate-box {
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(45deg, #e74c3c, #f39c12);
+  margin: 20px auto;
+  animation: rotate 4s linear infinite;
+  border-radius: 10px;
+}
+
+.rotate-circle {
+  width: 60px;
+  height: 60px;
+  background-color: #2ecc71;
+  margin: 20px auto;
+  border-radius: 50%;
+  animation: rotate 1.5s ease-in-out infinite;
+}
+
+/* Faster rotation animation */
+.rotate-fast {
+  width: 50px;
+  height: 50px;
+  background-color: #9b59b6;
+  margin: 20px auto;
+  animation: rotate 0.8s linear infinite;
+}
