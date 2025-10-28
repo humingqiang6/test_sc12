@@ -1,4 +1,37 @@
-```
+```kotlin
 # Compiled and build artifacts
-*.r
+*.class
+*.jar
+*.war
+*.ear
+*.kotlin_metadata
+*.kotlin_built
+*.meta
+*.synthetic
+
+# Dependencies
+.gradle/
+build/
+out/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# System files
+.DS_Store
+Thumbs.db
 ```
