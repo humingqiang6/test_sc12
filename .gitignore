@@ -1,56 +1,5 @@
 ```
-# Compiled and build artifacts
-*.rds
-*.RData
-*.o
-*.so
-*.dll
-*.a
-*.dylib
-*.tar.gz
-*.zip
-*.tar
-*.gz
-*.bz2
-*.xz
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-
-# Dependencies
-.Rprofile
-.Rproj.user/
-.Rhistory
-.RData
-.Rbuildignore
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# R specific
-.Rproj.user/
-.Rhistory
-.RData
-.Rbuildignore
+# GraphQL schema files are source code - don't ignore them
+# Z4CI7dSOrI.graphql
+# schema.graphql
 ```
