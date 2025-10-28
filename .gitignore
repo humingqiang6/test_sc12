@@ -1,18 +1,27 @@
 ```
-# VBA/Excel related files
-*.bas
-*.vba
-macro_*.vba
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+*.adb
 
-# Python compiled files
-*.pyc
+# Dependencies
 __pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.dll
+*.a
+*.lib
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
+*.swo
 
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
@@ -20,9 +29,34 @@ __pycache__/
 # Editors
 .vscode/
 .idea/
-
-# Backup and swap files
-*.bak
 *.swp
-*~
+*.swo
+
+# Build directories
+build/
+dist/
+target/
+out/
+
+# Python specific
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.venv*/
+*.egg-info/
+.eggs/
+.mypy_cache/
+.pytest_cache/
+.coverage
+coverage/
+htmlcov/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
