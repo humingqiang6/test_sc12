@@ -1,0 +1,38 @@
+# Makefile for C++ project
+# Randomly named Makefile for C++ project
+
+CXX = g++
+CXXFLAGS = -Wall -Wextra -std=c++17
+LDFLAGS = 
+TARGET = main
+SOURCES = $(wildcard *.cpp)
+OBJECTS = $(SOURCES:.cpp=.o)
+
+# Build target
+build: $(TARGET)
+
+$(TARGET): $(OBJECTS)
+	$(CXX) $(OBJECTS) -o $(TARGET) $(LDFLAGS)
+
+%.o: %.cpp
+	$(CXX) $(CXXFLAGS) -c $< -o $@
+
+# Test target (assumes you have test files)
+test: build
+	@echo "Running tests..."
+	# Add your test command here, for example:
+	# ./test_runner
+	# Or run a test executable if it exists
+	@if [ -f test ]; then ./test; else echo "No test executable found"; fi
+
+# Clean target
+clean:
+	rm -f *.o $(TARGET)
+	@echo "Build artifacts cleaned"
+
+# Additional target to run the built program
+run: build
+	./$(TARGET)
+
+# Phony targets
+.PHONY: build test clean run
