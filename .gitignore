@@ -1,34 +1,56 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+# Temporary Dockerfiles
+Dockerfile.*
 
 # Dependencies
-target/
-Cargo.lock
+*.pyc
+__pycache__/
+venv/
+.venv/
+pip-log.txt
+pipenv.lock
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
+# Environment variables
 .env
 .env.local
 *.env.*
 
-# Editors
+# Logs
+*.log
+
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
+*.tmp
 
-# Rust-specific
-**/target/
-Cargo.lock
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.python-version
+coverage/
+htmlcov/
+.coverage
+.pytest_cache/
+.mypy_cache/
+
+# Distribution / packaging
+.Python
+env/
+venv/
+.venv/
+.python-version
+pip-log.txt
+pipenv.lock
+*.whl
+dist/
+sdist/
+bdist/
 ```
