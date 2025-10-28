@@ -1,50 +1,7 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.out
+# SQL query files - assuming these might be generated
+*.sql
 
-# Dependencies
-.venv/
-venv/
-node_modules/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python specific
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-*.egg-info/
-dist/
-build/
-*.egg
-.mypy_cache/
-.pytest_cache/
-.tox/
-
-# System files
-.DS_Store
-Thumbs.db
+# If this is a database project, you might want to be more specific
+# For now, treating as potentially generated content
 ```
