@@ -1,20 +1,24 @@
 ```
-*.csproj.user
-*.suo
-*.user
-*.userosscache
-*.sln.docstates
-*.userprefs
-bin/
-obj/
-out/
-.vs/
-.vscode/
-*.log
+# PHP related
+*.php~
+
+# Temporary files
 *.tmp
-*.cache
 *.swp
-*.swo
-.DS_Store
-Thumbs.db
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Editor/IDE
+.vscode/
+.idea/
+
+# Dependencies (if any PHP frameworks are used)
+vendor/
+composer.lock
 ```
