@@ -1,1 +1,22 @@
-Nothing to ignore - the added file `redis_set_6mu385dt.py` is a source code file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.pl~
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
