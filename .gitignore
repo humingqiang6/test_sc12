@@ -1,4 +1,23 @@
 ```
-# Compiled and build artifacts
-*.cr
+# Julia installation
+julia-*/
+temp_unpack/
+julia.tar.gz
+
+# Julia build artifacts
+**/*.ji
+**/*.so
+
+# Julia stdlib artifacts
+**/base.cache
+**/julia-config.jl
+
+# Julia test packages
+**/test_packages/
+
+# Julia depot packages
+**/depot/packages/
+
+# Compressed files
+*.tar.gz
 ```
