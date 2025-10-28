@@ -1,1 +1,10 @@
-(ts, .js, .json, .md, .txt, .yml, .yaml, .toml, .cfg, .ini, etc.) and NO build artifacts, dependencies, or temp files — output an EMPTY .gitignore (i.e., output nothing).
+```
+# Scala compilation artifacts
+*.class
+*.tasty
+# Scala build directories
+.scala-build/
+.bsp/
+# Temporary/compiled files
+*.tmp
+```
