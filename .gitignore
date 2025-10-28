@@ -1,4 +1,5 @@
 ```
-# JSON files
-*.json
+# Temp files
+*.tmp
+Makefile_*
 ```
