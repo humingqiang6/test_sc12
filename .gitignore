@@ -1,9 +1,3 @@
-```
-# Terraform files
-*.tfstate
-*.tfstate.*
-*.tfvars
-.terraform/
-terraform.tfstate
-terraform.tfstate.backup
-```
+(filter_closure_c3868eef650e.groovy is a source code file, so it should not be added to .gitignore)
+
+(empty)
