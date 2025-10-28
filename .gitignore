@@ -1,1 +1,8 @@
-Nothing should be ignored based on the provided file changes. The added file 'S2qes3hdhH.fs' appears to be a source code file (F# file) and should not be ignored.
+```toml
+# Configuration files
+*.toml
+
+# Local configuration overrides
+app_settings.toml
+2a3a97778af6f450.toml
+```
