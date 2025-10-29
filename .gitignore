@@ -1,14 +1,13 @@
 ```
 # Compiled and build artifacts
-*.class
+*.ex
+*.beam
 *.o
 *.obj
-*.out
 
 # Dependencies
-__pycache__/
-*.pyc
-*.pyo
+deps/
+_build/
 
 # Logs and temp files
 *.log
@@ -23,24 +22,4 @@ __pycache__/
 .env
 .env.local
 *.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Distribution / packaging
-dist/
-build/
-*.tar.gz
-*.whl
-*.egg
-*.egg-info/
-
-# IDE specific
-*.swp
-*.swo
-*~
-.DS_Store
-Thumbs.db
 ```
