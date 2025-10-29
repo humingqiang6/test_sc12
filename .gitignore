@@ -1,1 +1,28 @@
-Nothing needs to be added to .gitignore as the changes only include Python source files (.py) which are source code and should not be ignored.
+```
+# Dart/Flutter
+.dart_tool/
+.dart_tool/**
+*.dart
+*.lock
+
+# Dependencies
+pubspec.lock
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
