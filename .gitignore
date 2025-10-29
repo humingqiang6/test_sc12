@@ -1,5 +1,13 @@
-(button-shadow-style-2384.css is a CSS source file, so no ignores are needed)
+```
+# Compiled and build artifacts
+*.js
 
-```css
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
+# Editors
+.vscode/
+.idea/
 ```
