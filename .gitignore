@@ -1,1 +1,30 @@
-Nothing to ignore - the added file `redis_set_6mu385dt.py` is a source code file that should be tracked in version control.
+```
+# Zig build artifacts
+zig-cache/
+zig-out/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependencies
+.zig/
+zig-*/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
