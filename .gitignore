@@ -1,4 +1,1 @@
-```
-# Temporary/Generated Docker Compose files
-docker-compose_*.yml
-```
+Nothing to output - the added file 'fortran_loop.f90' is a source code file and no build artifacts, dependencies, or temporary files are present in the changes.
