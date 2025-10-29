@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes. The list contains only a Dart source file (Car.dart) which is a source code file and should not be ignored.
+Nothing should be ignored since the added file `user_orders_query.sql` is a source code file and there are no build artifacts, dependencies, or temporary files in the changes.
