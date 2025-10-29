@@ -1,17 +1,52 @@
 ```
 # Compiled and build artifacts
-*.pl~
+*.class
+*.o
+*.obj
+*.out
+
+# Dependencies
+*.jar
+*.war
+*.ear
+target/
+lib/
+libs/
 
 # Logs and temp files
-*.tmp
 *.log
-
-# Editors
-.vscode/
-.idea/
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build systems
+.gradle/
+build/
+dist/
+out/
+
+# Python (if mixed project)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# Node.js (if mixed project)
+node_modules/
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
