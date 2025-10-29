@@ -1,41 +1,58 @@
 ```
-# Configuration and YAML files
-*.yml
-*.yaml
+# Docker-related
+*.tar
 
-# Ansible specific
-*.retry
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
 *.log
 
-# Backup and temp files
+# Temporary files
 *.tmp
-*.bak
-*~
-.swp
-.swo
+*.swp
+*.swo
 
 # Environment files
 .env
 .env.local
 *.env.*
 
-# Coverage reports
+# Editor/IDE files
+.vscode/
+.idea/
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.julia/
+zig*/
+julia-*/
+target/
+.gradle/
+
+# Build artifacts
+dist/
+build/
+*.pyc
+*.class
+*.o
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
+
+# Coverage
 coverage/
 htmlcov/
 .coverage
-
-# Logs
-*.log
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Editor files
-.vscode/
-.idea/
-*.swp
-*.swo
 
 # Compressed files
 *.zip
