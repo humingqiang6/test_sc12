@@ -2,12 +2,17 @@
 # Compiled and build artifacts
 *.o
 *.obj
-*.out
+*.class
+*.pyc
+__pycache__/
 
 # Dependencies
-vendor/
-*.mod
-*.sum
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+*.env.*
 
 # Logs and temp files
 *.log
@@ -18,8 +23,12 @@ vendor/
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-*.env.*
+# System files
+.DS_Store
+Thumbs.db
+
+# Build directories
+dist/
+build/
+target/
 ```
