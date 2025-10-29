@@ -1,62 +1,32 @@
 ```
 # Compiled and build artifacts
+*.beam
 *.o
 *.obj
-*.out
-*.adb
+
+# Erlang/Elixir specific
+_ebuild/
+erl_crash.dump
+*.plt
+*.tab
+*.dump
 
 # Dependencies
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-*.so
-*.dll
-*.a
-*.lib
+rebar3/
+ebin/
+deps/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
+
+# Editors
+.vscode/
+.idea/
 
 # Environment
 .env
 .env.local
 *.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Build directories
-build/
-dist/
-target/
-out/
-
-# Python specific
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-.venv*/
-*.egg-info/
-.eggs/
-.mypy_cache/
-.pytest_cache/
-.coverage
-coverage/
-htmlcov/
-
-# System files
-.DS_Store
-Thumbs.db
 ```
