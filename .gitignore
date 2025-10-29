@@ -1,35 +1,33 @@
 ```
-# SQL query files (if they are generated)
-*.sql
-
-# If this is a database project, you might want to ignore:
-# - Database dump files
-# - Migration artifacts
-# - Temporary SQL files
-
-# Common ignores
-*.log
-*.tmp
-*.swp
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
 # Environment
-.env
-.env.local
-.env.*
+.venv/
+venv/
+env/
+.ENV
 
-# Editors
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Local configuration
 .vscode/
 .idea/
 
-# Dependencies (if any)
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.pyc
-
-# Build artifacts (if any)
-dist/
-build/
-target/
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
 ```
