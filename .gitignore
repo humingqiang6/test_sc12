@@ -1,8 +1,4 @@
-```toml
-# Configuration files
-*.toml
-
-# Local configuration overrides
-app_settings.toml
-2a3a97778af6f450.toml
+```
+# SQL query files
+*.sql
 ```
