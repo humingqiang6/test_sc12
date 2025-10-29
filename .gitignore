@@ -1,13 +1,22 @@
 ```
-# PHP compiled files
-*.php~
+# Compiled and build artifacts
+*.swiftmodule
+*.swiftdoc
+*.sib
+*.sib~
+*.bc
+*.o
+*.obj
 
-# Temporary files
+# Dependencies
+Packages/
+.build/
+.swift-version
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
-
-# Logs
-*.log
 
 # Environment
 .env
@@ -17,8 +26,15 @@
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Dependencies
-vendor/
-node_modules/
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# System
+.DS_Store
+Thumbs.db
 ```
