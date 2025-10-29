@@ -1,1 +1,35 @@
-Nothing to output - the added file 'f614xchruy.py' is a source code file and should not be ignored.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Dependencies
+lib/
+deps/
+*.so
+*.dll
+*.a
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Crystal-specific
+.crystal/
+.sass-cache/
+```
+
+Wait, let me reconsider. The added files are just `.cr` files which are source code files, not build artifacts or dependencies. Looking at the list again:
+
+### Added files:
+['crystal_queue_udjlot9y.cr', 'queue_manager.cr']
+
+These are Crystal source code files, not build artifacts. No build artifacts, dependencies, or temp files are present in the changes.
+
+(empty)
