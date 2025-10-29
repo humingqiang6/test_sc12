@@ -1,60 +1,22 @@
 ```
 # Compiled and build artifacts
+*.ji
 *.o
 *.obj
 *.out
-*.adb
 
 # Dependencies
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-*.so
-*.dll
-*.a
-*.lib
+.julia/
+.julia_scratch/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
-
-# Environment
-.env
-.env.local
-*.env.*
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# Build directories
-build/
-dist/
-target/
-out/
-
-# Python specific
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-.venv*/
-*.egg-info/
-.eggs/
-.mypy_cache/
-.pytest_cache/
-.coverage
-coverage/
-htmlcov/
 
 # System files
 .DS_Store
