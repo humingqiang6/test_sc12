@@ -1,1 +1,32 @@
-Nothing should be ignored in this case, as the only added file is a source code file (.prolog) and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# Compiled Python files
+*.pyc
+__pycache__/
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Dependency directories
+venv/
+.venv/
+node_modules/
+.mypy_cache/
+.pytest_cache/
+```
