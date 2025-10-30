@@ -1,23 +1,25 @@
 ```
-# Compiled and build artifacts
-*.zig
-zig-cache/
-zig-out/
+# Generated/compiled Dart files
+*.g.dart
+*.freezed.dart
+*.g.part
+
+# Build outputs
+build/
+.dart_tool/
 
 # Dependencies
-zig-*/
+.pub/
+pubspec.lock
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
+# IDE files
 .idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
 
-# Environment
-.env
-.env.local
-*.env.*
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
