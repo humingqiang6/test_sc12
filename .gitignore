@@ -1,3 +1,7 @@
-(random_test_name.txt, sample_function.js, test_19x8iqdi.js are source/config files, no build artifacts, dependencies, or temp files in the changes)
+```
+# Temporary shell scripts
+*.sh~
 
-(empty — output nothing)
+# Process-specific temporary files
+*_*.sh
+```
