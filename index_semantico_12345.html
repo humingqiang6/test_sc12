@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página HTML5 Semântica</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #333;
+            color: white;
+            padding: 1rem;
+            text-align: center;
+        }
+        nav {
+            background-color: #555;
+            padding: 0.5rem;
+        }
+        nav ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+        nav li {
+            margin: 0 1rem;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+        main {
+            padding: 2rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        article {
+            margin-bottom: 2rem;
+        }
+        section {
+            margin-bottom: 1.5rem;
+        }
+        aside {
+            background-color: #f0f0f0;
+            padding: 1rem;
+            margin: 1rem 0;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Meu Site Semântico</h1>
+        <p>Um exemplo de página HTML5 com elementos semânticos</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#">Início</a></li>
+            <li><a href="#">Sobre</a></li>
+            <li><a href="#">Contato</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Bem-vindo ao Conteúdo Principal</h2>
+            <p>Esta é a seção principal da página, dentro do elemento &lt;main&gt;, que representa o conteúdo principal e relevante da página.</p>
+        </section>
+
+        <article>
+            <h2>Artigo Exemplo</h2>
+            <p>Este é um artigo independente de conteúdo, dentro do elemento &lt;article&gt;. Pode ser distribuído e reutilizado independentemente do resto da página.</p>
+            <aside>
+                <p>Este é um conteúdo complementar relacionado ao artigo, dentro do elemento &lt;aside&gt;.</p>
+            </aside>
+        </article>
+
+        <section>
+            <h2>Mais Informações</h2>
+            <p>Aqui temos outra seção de conteúdo dentro do elemento &lt;main&gt;, demonstrando como organizar diferentes seções de conteúdo.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Meu Site Semântico. Todos os direitos reservados.</p>
+        <p>Contato: exemplo@email.com</p>
+    </footer>
+</body>
+</html>
