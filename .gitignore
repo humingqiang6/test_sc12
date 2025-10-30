@@ -1,1 +1,44 @@
-Nothing should be ignored based on the provided file changes. The added file `hello_world_12345.py` is a source code file that should be tracked in version control.
+```
+# LaTeX auxiliary files
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.idx
+*.ind
+*.ilg
+*.pdf
+*.dvi
+*.ps
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.synctex
+*.synctex(busy)
+*.nav
+*.snm
+*.vrb
+*.run.xml
+*.bcf
+*.ist
+*.glg
+*.glo
+*.gls
+*.acn
+*.acr
+*.alg
+*.glstex
+*.tmp
+*.ltx
+*.out.py
+*.pytxcode
+*.pytxmcr
+*.sagetex.sage
+*.sagetex.py
+*.sagetex.scmd
+*. sagetex.sout
+```
