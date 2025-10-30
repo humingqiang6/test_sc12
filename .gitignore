@@ -1,5 +1,4 @@
-(product_pyhrcfcr.ts is a source file, so no .gitignore rules needed)
-
-```ts
-
+```
+# VBA files are source code - not ignoring them
+# The added .vba files appear to be source code, so they should not be ignored
 ```
