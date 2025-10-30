@@ -1,6 +1,1 @@
-```
-# PowerShell temp files
-*.ps1
-temp_*.ps1
-V2idCIcReg.ps1
-```
+Nothing to output - the added file 'square_function.fs' is a source code file (.fs extension indicates F# source file) and should not be ignored. No build artifacts, dependencies, or temporary files are present in the changes.
