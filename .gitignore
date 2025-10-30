@@ -1,11 +1,27 @@
 ```
 # Temporary files
 *.tmp
-tmp.*
-
-# Scripts and executables
-*.sh
+*.swp
+*.swo
 
 # Logs
 *.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# XML backup files
+*.xml~
+
+# System files
+.DS_Store
+Thumbs.db
 ```
