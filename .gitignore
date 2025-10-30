@@ -1,25 +1,3 @@
 ```
-# Generated/compiled Dart files
-*.g.dart
-*.freezed.dart
-*.g.part
-
-# Build outputs
-build/
-.dart_tool/
-
-# Dependencies
-.pub/
-pubspec.lock
-
-# IDE files
-.idea/
-.vscode/
-*.iml
-*.ipr
-*.iws
-
-# OS generated files
-.DS_Store
-Thumbs.db
+*.xml
 ```
