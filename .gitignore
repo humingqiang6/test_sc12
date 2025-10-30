@@ -1,13 +1,57 @@
-```yaml
-# Configuration and playbook files
-*.yml
-*.yaml
+```rust
+# Compiled and build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-# But preserve the specific added files since they appear to be legitimate config/playbook files
-# 7g81v7g43n.yml
-# restart_service_playbook.yml
+# Dependencies
+target/
+Cargo.lock
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Compression files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
-
-Wait, I need to reconsider. The files being added are YAML configuration files which are legitimate source/config files, not build artifacts or temporary files. Following rule #6, since only source/config files are being added (`.yml` files), the .gitignore should remain empty.
-
-(empty — output nothing)
