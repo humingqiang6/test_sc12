@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Laptop",
+    "price": 999.99,
+    "category": "Electronics"
+  },
+  {
+    "id": 2,
+    "name": "Coffee Mug",
+    "price": 12.50,
+    "category": "Home & Kitchen"
+  },
+  {
+    "id": 3,
+    "name": "Running Shoes",
+    "price": 89.99,
+    "category": "Sports"
+  },
+  {
+    "id": 4,
+    "name": "Book: Learn Python",
+    "price": 29.99,
+    "category": "Books"
+  },
+  {
+    "id": 5,
+    "name": "Bluetooth Headphones",
+    "price": 79.99,
+    "category": "Electronics"
+  }
+]
