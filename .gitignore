@@ -1,5 +1,15 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+# Executables
+multiplication_table
+random_name_652921e389195296
+
+# Nim build artifacts
+*.nimble
+nimcache/
+*.so
+*.dll
+*.exe
+*.out
+*.o
+*.obj
 ```
