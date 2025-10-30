@@ -1,0 +1,6 @@
+Contenido del array:
+banana
+cereza
+dátil
+frambuesa
+manzana
