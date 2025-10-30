@@ -1,10 +1,7 @@
-```python
+```
 # Compiled and build artifacts
 *.pyc
 __pycache__/
-*.o
-*.obj
-*.out
 
 # Dependencies
 .venv/
@@ -25,53 +22,21 @@ node_modules/
 .vscode/
 .idea/
 
-# Coverage reports
+# Coverage
+.coverage
 coverage/
 htmlcov/
-.coverage
 
 # Python specific
-*.py[cod]
-*$py.class
-*.so
+*.pyc
+*.pyo
+*.pyd
 .Python
-build/
-dist/
-*.egg
+*.so
 *.egg-info/
 .eggs/
-pip-log.txt
-pip-delete-this-directory.txt
 
-# MyPy
-.mypy_cache/
-
-# PyTest
-.pytest_cache/
-
-# Jupyter
-.ipynb_checkpoints/
-
-# Distribution / packaging
-.Python
-env/
-venv/
-ENV/
-env.bak/
-venv.bak/
-
-# IDE
-.idea/
-.vscode/
-*.swp
-*.swo
-
-# OS generated files
+# System files
 .DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
 Thumbs.db
 ```
