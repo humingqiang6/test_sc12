@@ -1,4 +1,46 @@
-```
-# Configuration files
-*.toml
+```ts
+# Compiled and build artifacts
+*.js
+*.tsbuildinfo
+dist/
+build/
+*.o
+*.obj
+*.out
+
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage
+coverage/
+htmlcov/
+*.coverage
+
+# OS generated
+.DS_Store
+Thumbs.db
+
+# TypeScript specific
+*.d.ts
+*.map
 ```
