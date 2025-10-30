@@ -1,0 +1,14 @@
+FROM ubuntu:latest
+
+# Create a volume to store application data
+VOLUME ["/app/data"]
+
+# Set working directory
+WORKDIR /app
+
+# Example: Create the volume directory and set permissions
+RUN mkdir -p /app/data && chmod 755 /app/data
+
+# Other instructions can go here
+# COPY . /app
+# CMD ["application"]
