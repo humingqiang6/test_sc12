@@ -1,73 +1,17 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.hi
-*.dyn_o
-*.p_o
-dist/
-build/
-target/
-
-# Dependencies
-.venv/
-venv/
-node_modules/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.julia/
-zig*/
-julia-*/
-
-# Logs and temp files
+# LaTeX auxiliary files
+*.aux
+*.bbl
+*.blg
+*.idx
+*.ind
+*.lof
+*.lot
+*.out
+*.toc
 *.log
-*.tmp
-*.swp
-*.swo
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Compression
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
 ```
