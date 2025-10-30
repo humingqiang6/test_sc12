@@ -1,20 +1,33 @@
 ```
-*.csproj.user
-*.suo
-*.user
-*.userosscache
-*.sln.docstates
-*.userprefs
-bin/
-obj/
-out/
-.vs/
-.vscode/
+# Compiled and build artifacts
+*.beam
+*.ez
+*.app
+*.so
+*.o
+*.obj
+
+# Dependencies
+deps/
+_build/
+ebin/
+
+# Logs and temp files
 *.log
-*.tmp
-*.cache
+erl_crash.dump
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
 *.swp
 *.swo
-.DS_Store
-Thumbs.db
+
+# Test coverage
+.coverage
+cover/
 ```
