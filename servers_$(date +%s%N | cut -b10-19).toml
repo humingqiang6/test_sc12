@@ -1,0 +1,8 @@
+# Server addresses array
+servers = [
+    "http://server1.example.com",
+    "http://server2.example.com",
+    "https://api.production.com",
+    "https://staging.test.com",
+    "http://backup.server.net"
+]
