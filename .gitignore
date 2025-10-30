@@ -1,15 +1,22 @@
 ```
-# LaTeX build artifacts
-*.aux
+# Compiled and build artifacts
+*.tsbuildinfo
+*.js
+*.js.map
+dist/
+build/
+# Dependencies
+node_modules/
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+# Logs and temp files
 *.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.pdf
+*.tmp
+# Environment
+.env
+.env.local
+.env.*
 ```
