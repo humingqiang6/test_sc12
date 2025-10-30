@@ -1,1 +1,32 @@
-Nothing to ignore - the added file `lua_script_HmzesE.lua` is a source code file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.swiftmodule
+*.swiftdoc
+*.sib
+*.sib~
+*.bc
+*.o
+*.obj
+
+# Dependencies
+Pods/
+Carthage/
+.build/
+DerivedData/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+```
