@@ -1,1 +1,1 @@
-Nothing should be ignored since only a single Lua source file was added without any build artifacts, dependencies, or temporary files.
+Nothing should be ignored since the added files are assembly source files (.asm) which are source code files and should be tracked in version control.
