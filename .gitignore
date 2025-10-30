@@ -1,92 +1,40 @@
 ```
-# Compiled files
-*.csproj.user
-*.suo
-*.user
-*.userosscache
-*.sln.docstates
-*.userprefs
-*.pidb
-*.metadata
-*.builds
-*.log
-*.csproj.CoreCompileInputs.cache
-*.csproj.AssemblyReference.cache
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
 # Dependencies
-packages/
-bin/
-obj/
-out/
-.vs/
-.vscode/
-.idea/
+.venv/
+venv/
+pip-wheel-metadata/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
-.env.*
-!.env.example
+*.env.*
 
-# OS generated files
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
-desktop.ini
+# Editors
+.vscode/
+.idea/
 
-# Testing
+# Coverage reports
+.coverage
 coverage/
 htmlcov/
-.coverage
-*.coverage
-.nyc_output/
 
-# Logs
-*.log
-!CHANGELOG.md
+# Pytest
+.pytest_cache/
 
-# Temporary files
-*.tmp
-*.temp
-*.bak
-*.swp
-*.swo
+# MyPy
+.mypy_cache/
 
-# Build outputs
+# Distribution / packaging
 dist/
 build/
-target/
-release/
-debug/
-*.dll
-*.exe
-*.so
-*.dylib
-*.jar
-*.war
-*.ear
-*.aar
-*.zip
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.7z
-*.rar
-*.gz
-*.bz2
-*.xz
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
+*.egg-info/
 ```
