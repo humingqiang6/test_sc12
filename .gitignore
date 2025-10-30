@@ -1,12 +1,23 @@
 ```
 # Compiled and build artifacts
-*.tsbuildinfo
-*.js
-*.js.map
-*.d.ts
+*.class
+*.o
+*.obj
+*.out
 
 # Dependencies
-node_modules/
+lib/
+target/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
 
 # Editors
 .vscode/
@@ -14,17 +25,7 @@ node_modules/
 *.swp
 *.swo
 
-# Logs and temp files
-*.log
-*.tmp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Build directories
-dist/
-build/
-out/
+# System files
+.DS_Store
+Thumbs.db
 ```
