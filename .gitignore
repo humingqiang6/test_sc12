@@ -1,20 +1,11 @@
 ```
-# Compiled and build artifacts
-*.beam
-*.o
-*.obj
+# Lua bytecode
+*.lua~
 
-# Erlang/Elixir specific
-_ebuild/
-erl_crash.dump
-*.plt
-*.tab
-*.dump
-
-# Dependencies
-rebar3/
-ebin/
-deps/
+# Environment files
+.env
+.env.local
+*.env.*
 
 # Logs and temp files
 *.log
@@ -24,9 +15,4 @@ deps/
 # Editors
 .vscode/
 .idea/
-
-# Environment
-.env
-.env.local
-*.env.*
 ```
