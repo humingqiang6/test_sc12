@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OrdenDeCompra>
+    <NumeroOrden>001</NumeroOrden>
+    <FechaOrden>2023-10-05</FechaOrden>
+    <Proveedor>
+        <Nombre>Proveedor Ejemplo S.A.</Nombre>
+        <Direccion>Calle Ficticia 123</Direccion>
+        <Ciudad>Ejemploville</Ciudad>
+        <CodigoPostal>12345</CodigoPostal>
+    </Proveedor>
+    <Articulos>
+        <Articulo>
+            <Codigo>ART001</Codigo>
+            <Descripcion>Artículo de ejemplo</Descripcion>
+            <Cantidad>10</Cantidad>
+            <PrecioUnitario>15.50</PrecioUnitario>
+        </Articulo>
+    </Articulos>
+    <Total>155.00</Total>
+</OrdenDeCompra>
