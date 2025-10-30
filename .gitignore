@@ -1,17 +1,12 @@
 ```
 # Compiled and build artifacts
-*.mex*
+*.beam
 *.o
 *.obj
-*.a
-*.so
-*.dll
-*.exe
-*.out
 
 # Dependencies
-.meteor/
-octave-workspace/
+deps/
+_build/
 
 # Logs and temp files
 *.log
@@ -26,19 +21,4 @@ octave-workspace/
 .env
 .env.local
 *.env.*
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Distribution / packaging
-dist/
-build/
-*.tar.gz
-*.zip
-
-# OS generated files
-.DS_Store
-Thumbs.db
 ```
