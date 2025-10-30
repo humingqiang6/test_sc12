@@ -1,4 +1,12 @@
 ```
-# GraphQL files - typically source code, not build artifacts
-# No ignores needed for .graphql files as they are source code
+# Compiled and build artifacts
+*.pl
+
+# Logs and temp files
+*.tmp
+*.log
+
+# Editors
+.vscode/
+.idea/
 ```
