@@ -1,14 +1,6 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-
-# Dependencies
-.venv/
-venv/
-node_modules/
+# Temporary Docker files
+Dockerfile.*
 
 # Logs and temp files
 *.log
@@ -24,20 +16,21 @@ node_modules/
 .vscode/
 .idea/
 
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Python specific
-*.pyc
+# Python
 __pycache__/
+*.pyc
 *.pyo
 *.pyd
 .Python
-*.so
+venv/
+.venv/
+.env
+env/
+ENV/
+.venv.bak/
+venv.bak/
 
-# Testing
-.pytest_cache/
-.mypy_cache/
+# Build directories
+build/
+dist/
 ```
