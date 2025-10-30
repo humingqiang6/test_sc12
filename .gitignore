@@ -1,1 +1,25 @@
-Nothing should be ignored based on the provided file changes. The added file `sumFunction.js` is a source code file that should be tracked in version control.
+```
+#Temp files
+*.tmp
+*.swp
+*.swo
+
+#Editor/IDE files
+.vscode/
+.idea/
+
+#System files
+.DS_Store
+Thumbs.db
+
+#Environment
+.env
+.env.local
+*.env.*
+
+#Logs
+*.log
+
+#Temp file from changes
+tmp.sUoZZ1QF3X.lua
+```
