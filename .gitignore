@@ -1,9 +1,1 @@
-```
-# VBA/Office files
-*.vba
-*.bas
-*.vbs
-*.vbe
-*.ds_store
-Thumbs.db
-```
+Nothing to ignore - the added file 'animal.rb' is a source code file and should be tracked in git. No build artifacts, dependencies, or temporary files are present in the changes.
