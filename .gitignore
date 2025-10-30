@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided file changes. The added file 'CmeSiO4VtR.hs' is a source code file (Haskell) and should not be added to .gitignore.
+```
+# Compiled and build artifacts
+*.v
+```
