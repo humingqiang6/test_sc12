@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided file changes. The added files (`api_script.py` and `stb8omn65u.py`) are Python source code files, which should not be ignored. There are no build artifacts, dependencies, or temporary files in the changes that would warrant adding ignore rules.
+```
+# GraphQL files
+*.graphql
+```
