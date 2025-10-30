@@ -1,4 +1,1 @@
-```
-# Configuration files
-*.ini
-```
+Nothing should be ignored since only a source file (.jsx) was added without any build artifacts, dependencies, or temporary files.
