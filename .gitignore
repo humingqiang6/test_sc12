@@ -1,4 +1,1 @@
-```
-# Compiled and build artifacts
-*.pp
-```
+Nothing to output - the added file 'person.rb' is a source code file and should not be ignored.
