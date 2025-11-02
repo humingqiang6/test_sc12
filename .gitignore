@@ -1,13 +1,29 @@
-```yaml
-# Configuration and playbook files
-*.yml
-*.yaml
-
-# But preserve the specific added files since they appear to be legitimate config/playbook files
-# 7g81v7g43n.yml
-# restart_service_playbook.yml
 ```
+# Compiled and build artifacts
+*.mex*
+*.o
+*.obj
+*.dll
+*.so
+*.a
+*.lib
+*.dylib
+*.exe
 
-Wait, I need to reconsider. The files being added are YAML configuration files which are legitimate source/config files, not build artifacts or temporary files. Following rule #6, since only source/config files are being added (`.yml` files), the .gitignore should remain empty.
+# Dependencies
+julia-*/
+*.jl.bak
 
-(empty — output nothing)
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
