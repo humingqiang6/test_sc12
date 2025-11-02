@@ -1,24 +1,31 @@
 ```
-# Compiled and build artifacts
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-*.out
-obj/
-bin/
+# React/JSX project
+*.jsx
+
 # Dependencies
-packages/
+node_modules/
+
+# Build artifacts
+dist/
+build/
+*.bundle.js
+*.min.js
+
 # Logs and temp files
 *.log
 *.tmp
-*.swp
+
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
+
 # Editors
 .vscode/
 .idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
 ```
