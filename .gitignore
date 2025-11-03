@@ -1,4 +1,5 @@
 ```
+# Temporary/Volatile files
 *.tmp
-*.sh
+*$(date*
 ```
