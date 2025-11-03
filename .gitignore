@@ -1,29 +1,3 @@
-```
-# Compiled and build artifacts
-*.css
-*.js
-*.pyc
-*.o
-*.obj
-dist/
-build/
-target/
-# Dependencies
-.venv/
-venv/
-node_modules/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-# Environment
-.env
-.env.local
-.env.*
-# Editors
-.vscode/
-.idea/
-```
+(load_and_summary.R is an R source file, which should not be ignored)
+
+(empty - output nothing)
