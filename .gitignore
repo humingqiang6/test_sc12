@@ -1,4 +1,33 @@
 ```
-# User data files
-user_data/
+# Compiled and build artifacts
+*.beam
+ebin/
+*.o
+*.obj
+
+# Dependencies
+deps/
+_build/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Temporary files
+*~
+*.swp
+*.swo
+
+# Generated files
+sequence_*.txt
 ```
