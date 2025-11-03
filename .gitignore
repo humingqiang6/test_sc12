@@ -1,1 +1,11 @@
-Nothing needs to be added to .gitignore for this change list, as it only contains a Kotlin source file (.kt) which should not be ignored.
+```
+# Compiled Python files
+*.pyc
+__pycache__/
+
+# Test files (if they contain sensitive data or are temporary)
+*.tmp
+
+# Logs
+*.log
+```
