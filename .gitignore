@@ -1,26 +1,3 @@
-```
-# Compiled and build artifacts
-*.beam
-*.app
-ebin/
-*.o
-*.obj
+Nothing should be ignored based on the provided file changes. The added file `book_record.fs` appears to be a source code file (F# script file) which should not be ignored.
 
-# Dependencies
-deps/
-_build/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
-```
+(empty output)
