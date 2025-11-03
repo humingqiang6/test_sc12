@@ -1,1 +1,11 @@
-(empty — output nothing)
+```
+# Elixir compiled files
+*.beam
+
+# Elixir build artifacts
+compile_info_*.ex
+
+# Dependencies
+deps/
+_build/
+```
