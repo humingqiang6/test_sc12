@@ -1,5 +1,4 @@
 ```
-# GraphQL schema files are source code - don't ignore them
-# rcmqob426a.graphql
-# schema.graphql
+# GraphQL files - preserve source files
+# Note: .graphql files are source code, not build artifacts, so they should not be ignored
 ```
