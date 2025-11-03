@@ -1,6 +1,4 @@
 ```
-# Temp files
-*.tmp
-*.sh
-tmp.*
+# PowerShell related
+*.ps1
 ```
