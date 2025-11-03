@@ -1,31 +1,136 @@
 ```
-# React/JSX project
-*.jsx
-
-# Dependencies
-node_modules/
-
 # Build artifacts
-dist/
-build/
-*.bundle.js
-*.min.js
+*.html
 
-# Logs and temp files
-*.log
+# Cache and temporary files
 *.tmp
+*.swp
+*~
 
-# Environment
+# Logs
+*.log
+
+# Environment files
 .env
 .env.local
-.env.*
+*.env.*
 
-# Editors
+# Editor files
 .vscode/
 .idea/
 *.swp
+*.swo
 
-# OS
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Dependency directories
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.env/
+
+# Build directories
+dist/
+build/
+*.egg-info/
+.tox/
+.coverage
+
+# Compressed files
+*.zip
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.gz
+*.rar
+*.7z
+
+# Testing
+.pytest_cache/
+.mypy_cache/
+.hypothesis/
+
+# Java/Gradle
+target/
+.gradle/
+*.class
+*.jar
+*.war
+
+# C/C++
+*.o
+*.a
+*.so
+*.dll
+*.exe
+*.out
+
+# Go
+*.a
+*.o
+*.so
+*.exe
+*.dll
+*.dylib
+*.test
+*.prof
+
+# Rust
+target/
+*.so
+*.dylib
+*.dll
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+.nyc_output
+coverage/
+.nyc_output/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+.env/
+pyvenv.cfg
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.git/
+*.git/
+.hg/
+*.hg/
+.svn/
+*.svn/
 .DS_Store
 Thumbs.db
 ```
