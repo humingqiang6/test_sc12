@@ -1,15 +1,24 @@
-```fsharp
-# F# specific ignores
-*.fsx~
-*.fs~
-*.fsi~
-*.fsproj.user
-*.fsproj.userosscache
-*.fsscript~
-*.fsscript
-bin/
-obj/
-out/
-.DS_Store
-Thumbs.db
+```
+# Compiled files
+*.mex*
+*.o
+*.obj
+
+# Dependencies
+octave-workspace
+*.mat
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
