@@ -1,3 +1,26 @@
-(product_table_12345.md is a source/markdown file, so no .gitignore rules needed)
+```
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.out
 
-(empty output)
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
