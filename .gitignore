@@ -1,1 +1,40 @@
-Nothing to output - the added file 'f614xchruy.py' is a source code file and should not be ignored.
+```
+# Elixir specific
+*.beam
+*.ez
+.erl_history
+.rebar
+.rebar3
+_deps/
+_build/
+cover/
+doc/
+ebin/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+log/
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies
+deps/
+```
