@@ -1,27 +1,55 @@
 ```
-# Julia installation directories
-julia-*/
-julia-install/
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
-# Compiled Julia files
-*.ji
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Python specific
+*.pyc
+*.pyo
+*.pyd
+.Python
 *.so
+*.egg-info/
+dist/
+build/
+*.dist-info/
 
-# Julia documentation and test files
-/share/doc/julia/
-/share/julia/test/
-/share/julia/stdlib/*/test/
-/share/julia/stdlib/*/*/test/
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
 
-# Julia base cache
-/share/julia/base.cache
+# PyTest
+.pytest_cache/
 
-# Julia man pages
-/share/man/man1/julia.1
+# Jupyter
+.ipynb_checkpoints/
 
-# Julia desktop files
-/share/applications/julia.desktop
-/share/appdata/julia.appdata.xml
-
+# System files
+.DS_Store
+Thumbs.db
 ```
-julia-1.9.4-linux-x86_64.tar.gz
