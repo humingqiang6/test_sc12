@@ -1,4 +1,16 @@
 ```
-# Configuration files
-*.hcl
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+max_finder
+
+# Logs and temp files
+*.tmp
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
