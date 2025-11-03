@@ -1,1 +1,26 @@
-(product_class_ts_234kj.ts is a source file, and there are no build artifacts, dependencies, or temp files in the changes, so output nothing)
+```
+# Compiled and build artifacts
+*.beam
+*.app
+*.appup
+*.rel
+
+# Dependencies
+rebar3/
+.erlang.cookie
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Elixir/Erlang specific
+_ebuild/
+*.plt
+```
