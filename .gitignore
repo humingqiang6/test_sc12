@@ -1,4 +1,1 @@
-```
-# Duplicate/backup files
-*._b[0-9a-f]{12}.php
-```
+Nothing should be ignored since the added file 'JItP3onng6.hs' is a source code file (.hs extension indicates Haskell source code) and there are no build artifacts, dependencies, or temporary files in the changes.
