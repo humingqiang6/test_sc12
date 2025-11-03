@@ -1,14 +1,12 @@
-```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
 *.o
 *.obj
 *.class
-*.exe
-*.dll
+*.pyc
+__pycache__/
 *.so
-*.a
+*.dll
+*.exe
 *.out
 
 # Dependencies
@@ -44,10 +42,6 @@ build/
 target/
 .gradle/
 
-# Python specific
-.mypy_cache/
-.pytest_cache/
-
 # Compressed files
 *.zip
 *.gz
@@ -71,4 +65,7 @@ target/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
+
+# Cache directories
+.mypy_cache/
+.pytest_cache/
