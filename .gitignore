@@ -1,31 +1,9 @@
 ```
-# React/JSX project
-*.jsx
-
-# Dependencies
-node_modules/
-
-# Build artifacts
-dist/
-build/
-*.bundle.js
-*.min.js
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Environment
+# Environment files
 .env
 .env.local
-.env.*
+*.env.*
 
-# Editors
-.vscode/
-.idea/
-*.swp
-
-# OS
-.DS_Store
-Thumbs.db
+# Configuration files
+db_config_*.ini
 ```
