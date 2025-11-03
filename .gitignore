@@ -4,19 +4,19 @@
 __pycache__/
 *.o
 *.obj
-*.beam
-*.ez
-*.app
-*.so
 *.dll
-*.dylib
-*.a
-*.lib
+*.so
+*.exe
+*.class
+*.out
 
 # Dependencies
-deps/
-_build/
-mix.lock
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+.env.*
 
 # Logs and temp files
 *.log
@@ -24,29 +24,56 @@ mix.lock
 *.swp
 *.swo
 
-# Environment
-.env
-.env.local
-*.env.*
-
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
+
+# System files
+.DS_Store
+Thumbs.db
 
 # Coverage
 coverage/
 htmlcov/
 .coverage
 
-# Distribution
+# Build directories
 dist/
 build/
-*.tar.gz
-*.zip
+target/
+.gradle/
 
-# OS generated files
-.DS_Store
-Thumbs.db
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
+.eggs/
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
