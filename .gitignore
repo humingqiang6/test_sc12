@@ -1,55 +1,5 @@
-```
-# Compiled and build artifacts
-*.class
+(redis_set_iu2vb8hn.py is a source file, so no .gitignore rules needed)
 
-# Dependencies
-*.jar
-*.war
-*.ear
-target/
+```python
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.iml
-*.iws
-*.ipr
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Archives
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
 ```
