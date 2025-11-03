@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided file changes. The list contains only a Dart source file (Car.dart) which is a source code file and should not be ignored.
+```
+# Generated from file changes
+*.thrift
+```
