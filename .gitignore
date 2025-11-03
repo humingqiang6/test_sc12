@@ -1,8 +1,15 @@
-```
-# Kubernetes/Docker artifacts
-*.yaml
-*.yml
-
-# Keep the deployment files since they appear to be source configuration
-# nginx-deployment.yaml and nginx-deployment-f8edf8850415.yaml are likely source files
+```fsharp
+# F# specific ignores
+*.fsx~
+*.fs~
+*.fsi~
+*.fsproj.user
+*.fsproj.userosscache
+*.fsscript~
+*.fsscript
+bin/
+obj/
+out/
+.DS_Store
+Thumbs.db
 ```
