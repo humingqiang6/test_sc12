@@ -1,1 +1,31 @@
-Nothing to output - the change list contains only a single source code file (.dart) which should not be ignored.
+```
+# TypeScript/JavaScript build artifacts
+*.js
+*.tsbuildinfo
+dist/
+build/
+lib/
+out/
+# Dependencies
+node_modules/
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+# Environment
+.env
+.env.local
+*.env.*
+# Logs
+*.log
+# Coverage
+coverage/
+htmlcov/
+# Temporary files
+*.tmp
+*.temp
+# System files
+.DS_Store
+Thumbs.db
+```
