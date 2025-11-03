@@ -1,5 +1,1 @@
-(button-shadow-style-2384.css is a CSS source file, so no ignores are needed)
-
-```css
-
-```
+Nothing should be ignored since the added files are Lua source files (.lua) which are source code files and should be tracked in version control.
