@@ -1,9 +1,1 @@
-```
-# Configuration files
-*.yml
-*.yaml
-
-# Workflow files
-test-workflow.yml
-edcf205a60856510.yml
-```
+Nothing should be ignored based on the provided file changes. The only added file is `haskell_merge_90266.hs`, which is a source code file and should not be ignored.
