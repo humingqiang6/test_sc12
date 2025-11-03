@@ -1,8 +1,30 @@
-```toml
-# Configuration files
-*.toml
+```
+# Database files
+*.sql
 
-# Local configuration overrides
-app_settings.toml
-2a3a97778af6f450.toml
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors
+.vscode/
+.idea/
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+.env
+.env.local
+.env.*
 ```
