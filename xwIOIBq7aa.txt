@@ -1,0 +1,2 @@
+Array manipulado:
+uva, manzana, frambuesa, cereza, banana
