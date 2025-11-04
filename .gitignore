@@ -1,31 +1,8 @@
-```
-# Compiled and build artifacts
-*.mex*
-*.o
-*.obj
-*.dll
-*.so
-*.dylib
-*.a
-*.lib
+```yaml
+# Kubernetes manifests
+*.yaml
+*.yml
 
-# Dependencies and build directories
-mex/
-build/
-dist/
-*.mat
-*.fig
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+# But preserve the specific deployment file since it was explicitly added
+!nginx-deployment.yaml
 ```
