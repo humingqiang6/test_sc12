@@ -1,19 +1,39 @@
 ```
-# Compiled and build artifacts
+# Ada build artifacts
+*.ali
 *.o
 *.obj
-*.out
-# Dependencies
-vendor/
-# Logs and temp files
-*.log
+*.so
+*.dll
+*.exe
+
+# Parallel execution artifacts
+parallel_task_*.adb
+
+# Temporary and generated files
 *.tmp
-*.swp
-# Environment
+*.log
+
+# Environment and config
 .env
 .env.local
 *.env.*
-# Editors
+
+# Editors and IDEs
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Dependencies and build directories
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
 ```
