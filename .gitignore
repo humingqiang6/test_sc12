@@ -1,1 +1,64 @@
-Nothing to output - the added file 'word_freq_counter.pl' is a Perl source code file and should not be ignored. The change list contains only a source code file without any build artifacts, dependencies, or temporary files that would require gitignore rules.
+```
+# Compiled and build artifacts
+*.swiftmodule
+*.swiftdoc
+*.sib
+*.sib~
+*.d
+*.o
+*.obj
+
+# Dependencies
+Pods/
+Carthage/
+.xcodeproj/project.xcworkspace/
+.xcodeproj/xcuserdata/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build outputs
+build/
+*.build/
+DerivedData/
+
+# Packages
+*.pkg
+*.deb
+*.rpm
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+```
