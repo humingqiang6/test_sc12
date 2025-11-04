@@ -1,5 +1,1 @@
-```
-# Configuration files
-*.yml
-*.yaml
-```
+Nothing should be ignored based on the provided file changes. The added files (`perl_array_script.pl` and `xwIOIBq7aa.txt`) are source/config files and don't match any common ignore patterns.
