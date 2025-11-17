@@ -1,9 +1,1 @@
-```
-# Configuration files
-*.yml
-*.yaml
-
-# Workflow files
-test-workflow.yml
-edcf205a60856510.yml
-```
+(user_orders_join.sql is a source file, no build artifacts, dependencies, or temp files in the changes)
