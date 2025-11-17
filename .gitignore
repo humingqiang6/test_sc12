@@ -1,5 +1,1 @@
-```
-# GraphQL schema files are source code - don't ignore them
-# Z4CI7dSOrI.graphql
-# schema.graphql
-```
+Nothing should be ignored based on the provided file changes. The added files (HMuSX21YZe.php, form_handler.php, qNvBXGNecC.php) are all PHP source code files, which should be tracked in version control.
