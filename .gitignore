@@ -1,1 +1,5 @@
-Nothing should be ignored based on the provided file changes. The added file `user_interface_abc123.ts` is a TypeScript source file that should be tracked in version control.
+```
+# Logs and temp files
+*.log
+server_output.log
+```
