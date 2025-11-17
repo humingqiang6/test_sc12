@@ -1,4 +1,1 @@
-```
-# Compiled and build artifacts
-*.proto
-```
+Nothing should be ignored based on the provided file changes. The added file `hello_world_12345.html` is a source file and should not be ignored.
