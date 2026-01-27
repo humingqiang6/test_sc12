@@ -1,4 +1,1 @@
-```
-# Configuration files
-*.toml
-```
+(randomFile.hs is a source file, so it should not be ignored)
