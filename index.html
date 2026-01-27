@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manipulação do DOM</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 600px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+        #texto-alvo {
+            font-size: 24px;
+            color: #333;
+            padding: 20px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            margin-top: 20px;
+        }
+        button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-top: 10px;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+    <h1>Exemplo de Manipulação do DOM</h1>
+    <p>Clique no botão abaixo para ver a mágica acontecer:</p>
+    
+    <div id="texto-alvo">
+        Este é o texto original que será alterado pelo JavaScript.
+    </div>
+    
+    <button onclick="alterarTexto()">Clique Aqui!</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
