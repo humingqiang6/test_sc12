@@ -1,0 +1,68 @@
+\documentclass{article}
+\usepackage[utf8]{inputenc}
+
+\title{Sample LaTeX Document}
+\author{Your Name}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\section{Introduction}
+
+This is a sample LaTeX document created to demonstrate basic formatting. Here are some key features:
+
+\subsection{Lists}
+
+\subsubsection{Bullet Points}
+\begin{itemize}
+    \item Item one
+    \item Item two
+    \item Item three
+\end{itemize}
+
+\subsubsection{Numbered List}
+\begin{enumerate}
+    \item First item
+    \item Second item
+    \item Third item
+\end{enumerate}
+
+\subsection{Tables}
+
+Here's a simple table:
+
+\begin{table}[h]
+\centering
+\begin{tabular}{|c|c|c|}
+\hline
+\textbf{Column 1} & \textbf{Column 2} & \textbf{Column 3} \\
+\hline
+A & B & C \\
+\hline
+1 & 2 & 3 \\
+\hline
+\end{tabular}
+\caption{Example table}
+\label{tab:example}
+\end{table}
+
+\subsection{Mathematics}
+
+Inline math: $E = mc^2$
+
+Displayed math:
+\begin{equation}
+    \int_{0}^{\infty} e^{-x^2} dx = \frac{\sqrt{\pi}}{2}
+\end{equation}
+
+\subsection{Code}
+
+Here's some code in verbatim:
+\begin{verbatim}
+def hello_world():
+    print("Hello, World!")
+\end{verbatim}
+
+\end{document}
