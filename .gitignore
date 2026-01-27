@@ -1,4 +1,19 @@
 ```
-*.tmp
-*.sh
+# LaTeX auxiliary files
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdfsync
+*.run.xml
+*.bcf
+*.xml
+*.synctex(busy)
 ```
