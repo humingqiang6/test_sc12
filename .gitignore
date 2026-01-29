@@ -1,4 +1,1 @@
-```
-# Compiled files
-*.cr
-```
+Nothing needs to be added to .gitignore since only a Python source file (`lambda_a9i8k3b3.py`) was added, which is a source code file that should not be ignored.
