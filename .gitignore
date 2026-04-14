@@ -1,1 +1,1 @@
-Nothing should be ignored in this case, as only a Python source file (.py) was added without any build artifacts, dependencies, or temporary files.
+Nothing needs to be added to .gitignore since the only change is adding a single Ada source file (.adb) without any build artifacts, dependencies, or temporary files.
