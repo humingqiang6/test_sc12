@@ -1,24 +1,6 @@
 ```
-# PHP compiled files
-*.php~
+# GraphQL schema files
+*.graphql
 
-# Temporary files
-*.tmp
-*.swp
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Dependencies
-vendor/
-node_modules/
+# Preserve any existing rules
 ```
