@@ -1,4 +1,4 @@
 ```
-# Docker-related
-Dockerfile
+# Compiled and build artifacts
+*.cr
 ```
